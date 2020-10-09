@@ -6,4 +6,4 @@ This is a work in progress. I want to make this theme publicly available, but ri
 
 ## Setup
 
-1. [Quick Setup](Quick Setup)
+1. [Quick Setup]()
