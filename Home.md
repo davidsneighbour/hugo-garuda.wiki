@@ -5,3 +5,19 @@ This is a work in progress. I want to make this theme publicly available, but ri
 ## Setup
 
 1. [[Quick Setup]]
+1. [[Update Theme]]
+
+## Configuration
+
+1. [[Config Options]]
+1. [[Configure Sidebar]]
+1. [[Configure Footer Area]]
+1. [[Configure Common Design Elements]]
+
+## Customization
+
+1. [[Override Theme Parts]]
+1. [[Custom Webfonts]]
+1. [[Custom Stylesheets]]
+1. [[Override Layouts]]
+1. [[Custom Icons]]
