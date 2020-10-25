@@ -6,6 +6,7 @@ This is a work in progress. I want to make this theme publicly available, but ri
 
 1. [[Quick Setup]]
 1. [[Update Theme]]
+1. [[DNB Hugo Garuda Template]]
 
 ## Configuration
 
