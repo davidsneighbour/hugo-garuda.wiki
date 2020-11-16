@@ -28,3 +28,4 @@ This is a work in progress. I want to make this theme publicly available, but ri
 1.   [[Custom Stylesheets]]
 1.   [[Override Layouts]]
 1.   [[Custom Icons]]
+1.   [[Content Hooks]]
