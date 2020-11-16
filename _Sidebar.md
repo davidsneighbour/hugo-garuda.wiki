@@ -25,3 +25,4 @@
 1.   [[Custom Stylesheets]]
 1.   [[Override Layouts]]
 1.   [[Custom Icons]]
+1.   [[Content Hooks]]
